@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>Happy Birthday</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Titan+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div id="portalPage">
+
+<h1>Medical Knowledge Portal</h1>
+<p>Quick Reference for MBBS Students</p>
+
+<div class="info-grid">
+
+<div class="card">
+<h3>🧠 Brain Fact</h3>
+<p>The human brain contains about 86 billion neurons and consumes nearly 20% of the body's energy.</p>
+</div>
+
+<div class="card">
+<h3>❤️ Heart Fact</h3>
+<p>The human heart beats about 100,000 times per day.</p>
+</div>
+
+<div class="card">
+<h3>🫁 Lung Fact</h3>
+<p>Your lungs contain around 300 million alveoli.</p>
+</div>
+
+<div class="card">
+<h3>🦴 Bone Fact</h3>
+<p>The adult human body contains 206 bones.</p>
+</div>
+
+<div class="card">
+<h3>🧬 DNA Fact</h3>
+<p>If all DNA in your body were stretched out it would reach the Sun and back.</p>
+</div>
+
+<div class="card">
+<h3>🩸 Blood Fact</h3>
+<p>Red blood cells travel about 19,000 km through the body each day.</p>
+</div>
+
+</div>
+<div class="fact-generator">
+
+<h3>🧠 Random Medical Fact</h3>
+
+<p id="factText">
+Click the button to learn something interesting.
+</p>
+
+<button onclick="newFact()">Generate Fact</button>
+
+</div>
+<h2>Medical Record Access</h2>
+
+<input type="password" id="secretCode" placeholder="Enter reference code">
+
+<button onclick="checkCode()">Access Record</button>
+
+</div>
+<div id="loadingScreen">
+  <img src="matrix.gif" class="matrix-bg">
+
+<h2>Decrypting Medical Record...</h2>
+
+<div class="loader"></div>
+
+<p id="loadingText">Accessing Personal File...</p>
+
+</div>
+<div id="birthdayPage" style="display:none;">
+  
+  <img class="flags-left" src="images/flags-left.png">
+<img class="flags-right" src="images/flags-right.png">
+ 
+<div class="fogos">
+  <div class="f1">
+    <span><i></i></span>
+    <span><i></i></span>
+    <span><i></i></span>
+  </div>
+  <div class="f2">
+    <span><i></i></span>
+    <span><i></i></span>
+    <span><i></i></span>
+  </div>
+  <div class="f3">
+    <span><i></i></span>
+    <span><i></i></span>
+    <span><i></i></span>
+  </div>
+  <div class="f4">
+    <span><i></i></span>
+    <span><i></i></span>
+    <span><i></i></span>
+  </div>
+</div>
+
+
+<img class="corner-left" src="https://cdn-icons-png.flaticon.com/512/3468/3468371.png">
+<img class="corner-right" src="https://cdn-icons-png.flaticon.com/512/3468/3468371.png">
+<img class="dot dot1" src="images/dot.png">
+<img class="dot dot2" src="images/dot.png">
+<img class="dot dot3" src="images/dot.png">
+<img class="dot dot4" src="images/dot.png">
+<img class="dot dot5" src="images/dot.png">
+<img class="dot dot6" src="images/dot.png">
+<img class="dot dot7" src="images/dot.png">
+<img class="dot dot8" src="images/dot.png">
+<img class="dot dot9" src="images/dot.png">
+<img class="dot dot10" src="images/dot.png">
+<div class="container">
+
+<div class="left">
+
+<h1 class="title">
+
+
+<span>H</span>
+<span>a</span>
+<span>p</span>
+<span>p</span>
+<span>y</span>
+<img class="hat" src="images/hat.png">
+</h1>
+
+<h1 class="title2">
+<span>B</span>
+<span>i</span>
+<span>r</span>
+<span>t</span>
+<span>h</span>
+<span>d</span>
+<span>a</span>
+<span>y</span>
+</h1>
+
+<div class="date">10th march</div>
+
+<button class="btn" onclick="openCard()">
+Click here for msg surprise 🎁
+</button>
+<div class="cake-area">
+
+<span id="bdaycake">🎂</span>
+<br>
+
+<button onclick="blowCandle()">Blow Candle</button>
+
+</div>
+
+</div>
+<div class="right">
+
+<div class="photo-box">
+
+<img class="balloon-left" src="images/balloon1.png">
+
+<img class="photo" src="photo.jpg">
+
+<img class="balloon-right" src="images/balloon2.png">
+
+<div class="name-box">
+Dr.SANJANA
+</div>
+
+</div>
+
+<img class="smile-emoji" src="images/smile.png">
+
+<span class="emoji">😊🎂</span>
+
+</div>
+</div>
+
+<img class="balloon" src="https://cdn-icons-png.flaticon.com/512/3468/3468334.png">
+
+<div class="popup" id="popup">
+  <div class="popup-card">
+
+
+
+<span class="close" onclick="closeCard()">×</span>
+
+<h2>To Sanju ❤️</h2>
+
+<div class="card-content">
+  <img src="images/message.png">
+
+<p>
+My Nakama, you are a very special girl 💖  
+I always silently thank fate for coming into my life.  
+Today I wish you all the best, lots of health and joy 🎉  
+
+I hope we celebrate many more birthdays together.
+
+Happy Birthday ❤️
+</p>
+
+</div>
+</div>
+</div>
+
+<audio id="bgMusic" loop>
+<source src="music.mp3" type="audio/mp3">
+</audio>
+
+<button class="back-btn" onclick="goPortal()">Back to Portal</button>
+
+<button class="music-btn" onclick="playMusic()">▶ Play Music</button>
+
+<button class="stop-btn" onclick="pauseMusic()">■ Stop</button>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+<script>
+
+function goPortal(){
+document.getElementById("birthdayPage").style.display="none";
+document.getElementById("portalPage").style.display="block";
+}
+
+function playMusic(){
+document.getElementById("bgMusic").play();
+}
+
+function pauseMusic(){
+document.getElementById("bgMusic").pause();
+}
+
+</script>
+</body>
+</html>
